@@ -5,7 +5,7 @@
 
 ## 🌍 Overview  
 
-**Pleistocene Survival** is a brutal, immersive survival simulation set in the Ice Age. The player is thrust into an unrelenting natural world, with nothing but their wits, their hands, and the knowledge they gather. There's no magic, no tech, and no shortcuts—only the cold, hunger, and the distant sounds of predators on the wind.
+**The Pleistocene Project** is a brutal, immersive survival simulation set in the Ice Age. The player is thrust into an unrelenting natural world, with nothing but their wits, their hands, and the knowledge they gather. There's no magic, no tech, and no shortcuts—only the cold, hunger, and the distant sounds of predators on the wind.
 
 The game focuses on **realism**, **immersion**, and **environmental storytelling**, aiming to capture the experience of what it might have truly meant to survive as a lone human tens of thousands of years ago.
 
@@ -20,7 +20,7 @@ Survival mechanics are grounded in physical reality: **thermoregulation**, **nut
 Animals and plants exist independently of the player. They move, breed, migrate, and interact with each other naturally. The world evolves whether or not the player is present.
 
 ### Environmental Immersion  
-There’s no minimap, quest markers, or overt UI. Players must learn to read **animal behavior**, **cloud formations**, **seasonal patterns**, and **track time by the sun**.
+There’s no mini-map, quest markers, or overt UI. Players must learn to read **animal behaviour**, **cloud formations**, **seasonal patterns**, and **track time by the sun**.
 
 ### Emergent Storytelling  
 There is no scripted narrative—**your survival is the story**. Each life is a unique tale shaped by weather, environment, and instinctual decision-making.
@@ -43,15 +43,6 @@ There is no scripted narrative—**your survival is the story**. Each life is a 
 - Deliver a survival experience that’s **tense**, **rewarding**, and **completely free of hand-holding**.  
 - Expand into **co-op multiplayer** for shared survival experiences.  
 - Offer **historically informed content** based on anthropological and paleontological research.
-
----
-
-## 🌎 Inspirations  
-
-- **The Long Dark** – Harsh survival, solitude, and environmental storytelling.  
-- **Green Hell** – Complex survival systems rooted in realism.  
-- **Ancestors: The Humankind Odyssey** – Exploration of early human challenges.  
-- **Pleistocene Ecosystem Research** – Scientific sources on extinct fauna, flora, and climates.
 
 ---
 
